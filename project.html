@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Proyek | Portofolio</title>
+  <meta name="description" content="Contoh proyek yang telah dibuat." />
+  <link rel="stylesheet" href="styles.css" />
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <img src="assets/logo.svg" alt="Logo portofolio" class="brand-logo" />
+      <div>
+        <p class="brand-kicker">Portfolio</p>
+        <h1>Proyek Saya</h1>
+      </div>
+    </div>
+
+    <button class="menu-toggle" aria-label="Buka menu navigasi" aria-expanded="false">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+
+    <nav class="main-nav" aria-label="Navigasi utama">
+      <a href="index.html">Beranda</a>
+      <a href="profil.html">Profil</a>
+      <a href="skill.html">Keahlian</a>
+      <a href="project.html" class="active">Proyek</a>
+      <a href="kontak.html">Kontak</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div>
+        <p class="eyebrow">Portofolio Proyek</p>
+        <h2>Contoh karya yang menunjukkan gaya visual dan fungsi praktis.</h2>
+        <p class="hero-copy">
+          Berikut beberapa contoh proyek yang telah saya buat. Proyek-proyek ini dirancang untuk menunjukkan kemampuan saya dalam desain, pengembangan web, dan konsep game.
+        </p>
+      </div>
+    </section>
+
+<section class="project-showcase">
+      <article class="project-card project-template">
+        <div class="project-visual project-screenshot">
+          <img src="assets/Kilas Info.png" alt="Tampilan website project" />
+        </div>
+        <div class="project-copy">
+          <h3>KilasInfo</h3>
+          <p>Sebuah website buatan saya untuk menampilkan informasi terkini.</p>
+          <a class="btn btn-secondary" href="http://kilasinfo.42web.io/index.php" target="_blank" rel="noreferrer noopener">Lihat Website</a>
+        </div>
+      </article>
+    </section>
+
+    <section class="project-showcase">
+      <article class="project-card project-template">
+        <div class="project-visual project-screenshot">
+          <img src="assets/PocketTrack.png" alt="Tampilan website project" />
+        </div>
+        <div class="project-copy">
+          <h3>PocketTrack</h3>
+          <p>Sebuah website buatan saya untuk mencatat pemasukan dan pengluaran di setiap harinya.</p>
+          <a class="btn btn-secondary" href="https://xyyzooo.github.io/PocketTrack/" target="_blank" rel="noreferrer noopener">Lihat Website</a>
+        </div>
+      </article>
+    </section>
+
+    <section class="project-showcase">
+      <article class="project-card project-template">
+        <div class="project-visual project-screenshot">
+          <img src="assets/ConcertGo.png" alt="Tampilan website project" />
+        </div>
+        <div class="project-copy">
+          <h3>ConcertGo</h3>
+          <p>Sebuah website buatan saya untuk memesan tiket konser.</p>
+          <a class="btn btn-secondary" href="https://xyyzooo.github.io/ConcertGo/" target="_blank" rel="noreferrer noopener">Lihat Website</a>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© <span id="year"></span> Portofolio Pribadi.</p>
+  </footer>
+</body>
+</html>

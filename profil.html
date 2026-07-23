@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Profil | Portofolio</title>
+  <meta name="description" content="Profil pribadi, pendidikan, dan prestasi." />
+  <link rel="stylesheet" href="styles.css" />
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <img src="assets/logo.svg" alt="Logo portofolio" class="brand-logo" />
+      <div>
+        <p class="brand-kicker">Portfolio</p>
+        <h1>Azka Faadilah Arrafi</h1>
+      </div>
+    </div>
+
+    <button class="menu-toggle" aria-label="Buka menu navigasi" aria-expanded="false">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+
+    <nav class="main-nav" aria-label="Navigasi utama">
+      <a href="index.html">Beranda</a>
+      <a href="profil.html" class="active">Profil</a>
+      <a href="skill.html">Keahlian</a>
+      <a href="project.html">Proyek</a>
+      <a href="kontak.html">Kontak</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero profile-hero">
+      <div>
+        <p class="eyebrow">Profil Pribadi</p>
+        <h2>Identitas, pendidikan, dan pencapaian yang terus berkembang.</h2>
+        <p class="hero-copy">
+          Saya adalah seseorang yang tertarik dengan kreativitas, teknologi, dan pengalaman pengguna. Saya aktif belajar, menyelesaikan tugas secara konsisten, dan terus mengembangkan kemampuan di bidang web serta game.
+        </p>
+      </div>
+
+      <aside class="hero-card">
+        <div class="profile-frame">
+          <img src="assets/FotoProfil.jpeg" alt="Foto profil saya" />
+        </div>
+        <p class="card-label">Detail Profil</p>
+        <ul>
+          <li><strong>Tempat lahir:</strong> Jakarta</li>
+          <li><strong>Tanggal lahir:</strong> 16 Mei 2009</li>
+          <li><strong>Pendidikan:</strong> SMKN 6 Jakarta dan pembelajaran mandiri</li>
+          <li><strong>Minat:</strong> Web, game, dan desain antarmuka</li>
+        </ul>
+      </aside>
+    </section>
+
+    <section class="content-grid profile-layout">
+      <article class="info-card full-card">
+        <p class="card-label">Pendidikan</p>
+        <div class="timeline">
+          <div class="timeline-item">
+            <h3>Les Kedinasan - Science Society</h3>
+            <p>2026 - Sekarang</p>
+          </div>
+          <div class="timeline-item">
+            <h3>SMKN 6 Jakarta</h3>
+            <p>2024 - Sekarang</p>
+          </div>
+          <div class="timeline-item">
+            <h3>SMPN 124 Jakarta</h3>
+            <p>2021 - 2024</p>
+          </div>
+          <div class="timeline-item">
+            <h3>SDN Pela Mampang 14 Pagi</h3>
+            <p>2016 - 2021</p>
+          </div>
+          <div class="timeline-item">
+            <h3>TK Nurul Badar</h3>
+            <p>2014 - 2015</p>
+          </div>
+        </div>
+      </article>
+
+      <article class="info-card full-card">
+        <p class="card-label">Prestasi</p>
+        <ul class="achievement-list">
+          <li>JUARA 3 KEJUARAAN BHARADUTA CHAMPIONSHIP SERIES 6 PIALA KEMENPORA RI 2025.</li>
+          <li>JUARA 2 O2SN KARATE PUTRA TINGKAT KOTA 2023.</li>
+          <li>JUARA 2 KARATE ESA UNGGUL CUP 2023.</li>
+          <li>JUARA 1 KARATE KEMENPORA RI 2023.</li>
+          <li>JUARA 3 SELEKSI ATLET KARATE DO GOJUKAI KOMDA DKI JAKARTA 2022.</li>
+        </ul>
+      </article>
+
+      <article class="info-card full-card">
+        <p class="card-label">Hobi</p>
+        <div class="tag-list">
+          <span>Beladiri</span>
+          <span>Berolahraga</span>
+          <span>Ngoding</span>
+          <span>Traveling</span>
+          <span>Bermain Game</span>
+          <span>Desain</span>
+          <span>Menonton Film</span>
+          <span>Belajar Teknologi</span>
+          <span>Mendengarkan Musik</span>
+          <span>Bernyanyi</span>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© <span id="year"></span> Portofolio Pribadi.</p>
+  </footer>
+</body>
+</html>

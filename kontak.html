@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kontak | Portofolio</title>
+  <meta name="description" content="Informasi kontak, sosial media, dan formulir pesan." />
+  <link rel="stylesheet" href="styles.css" />
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <img src="assets/logo.svg" alt="Logo portofolio" class="brand-logo" />
+      <div>
+        <p class="brand-kicker">Portfolio</p>
+        <h1>Hubungi Saya</h1>
+      </div>
+    </div>
+
+    <button class="menu-toggle" aria-label="Buka menu navigasi" aria-expanded="false">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+
+    <nav class="main-nav" aria-label="Navigasi utama">
+      <a href="index.html">Beranda</a>
+      <a href="profil.html">Profil</a>
+      <a href="skill.html">Keahlian</a>
+      <a href="project.html">Proyek</a>
+      <a href="kontak.html" class="active">Kontak</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero contact-hero">
+      <div>
+        <p class="eyebrow">Kontak</p>
+        <h2>Siap bekerja sama atau berdiskusi ide baru?</h2>
+        <p class="hero-copy">
+          Saya terbuka untuk kolaborasi, proyek kreatif, dan diskusi seputar pengembangan web serta game. Hubungi saya melalui email, telepon, WhatsApp, atau media sosial.
+        </p>
+      </div>
+
+      <aside class="hero-card">
+        <p class="card-label">Informasi kontak</p>
+        <ul>
+          <li><strong>Alamat:</strong> Jakarta, Indonesia</li>
+          <li><strong>Email:</strong> azkafaadilaharrafi@gmail.com</li>
+          <li><strong>Telepon:</strong> +62 856-9432-8104</li>
+        </ul>
+      </aside>
+    </section>
+
+    <section class="contact-layout">
+      <div class="contact-panel">
+        <h2>Kirim pesan</h2>
+        <p class="hero-copy">
+          Form ini akan membuka aplikasi email Anda dengan pesan yang sudah terisi, sehingga Anda bisa langsung mengirimnya ke alamat email pribadi.
+        </p>
+        <form id="contactForm" novalidate>
+          <label>
+            Nama
+            <input type="text" id="name" name="name" placeholder="Masukkan nama Anda" required />
+          </label>
+
+          <label>
+            Email
+            <input type="email" id="email" name="email" placeholder="nama@email.com" required />
+          </label>
+
+          <label>
+            Pesan
+            <textarea id="message" name="message" rows="5" placeholder="Tulis pesan singkat" required></textarea>
+          </label>
+
+          <button type="submit" class="btn btn-primary">Kirim Pesan</button>
+          <p id="formFeedback" class="form-feedback" aria-live="polite"></p>
+        </form>
+      </div>
+
+      <div class="contact-panel">
+        <h2>Sosial Media</h2>
+        <div class="social-grid">
+          <a href="https://www.instagram.com/brucezyyy_?igsh=cGxkMW5ldnpwOW8z" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="Instagram">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>
+            <span>Instagram</span>
+          </a>
+
+          <a href="https://wa.me/6285694328104" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="WhatsApp">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3C7.03 3 3 7.03 3 12c0 1.53.38 3.02 1.1 4.31L3 21l4.88-1.1A8.94 8.94 0 0 0 12 21c4.97 0 9-4.03 9-9s-4.03-9-9-9Zm0 16.4c-1.37 0-2.71-.37-3.88-1.07l-.28-.16-2.9.66.62-2.83-.18-.29A7.36 7.36 0 0 1 4.6 12c0-4.04 3.28-7.33 7.33-7.33 4.04 0 7.33 3.29 7.33 7.33 0 4.04-3.29 7.33-7.33 7.33Zm4.06-5.24c-.22-.11-1.31-.64-1.51-.71-.2-.07-.35-.11-.5.11-.15.22-.57.71-.7.86-.13.15-.26.17-.48.06-.22-.11-.93-.35-1.77-1.1-.65-.58-1.09-1.29-1.22-1.51-.13-.22-.01-.34.1-.45.1-.1.22-.26.33-.39.11-.13.15-.22.22-.37.07-.15.03-.28-.02-.39-.05-.11-.5-1.2-.69-1.64-.18-.43-.37-.37-.5-.38-.13-.01-.27-.01-.42-.01-.15 0-.39.06-.59.28-.2.22-.77.75-.77 1.84s.79 2.13.9 2.28c.11.15 1.55 2.37 3.76 3.32.53.23.94.37 1.26.47.53.17 1.01.15 1.39.09.42-.06 1.31-.53 1.49-1.04.18-.51.18-.95.13-1.04-.05-.09-.2-.15-.42-.26Z" fill="currentColor"/></svg>
+            <span>WhatsApp</span>
+          </a>
+
+          <a href="https://www.tiktok.com/@xyyzoo0?_r=1&_t=ZS-93qSAuzZ6BR" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="TikTok">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15.5 3c.41 3.34 2.9 5.34 5.5 5.87v2.94c-1.7.14-3.4-.42-4.86-1.45v6.34c0 3.91-3.17 7.08-7.08 7.08-1.77 0-3.4-.65-4.68-1.73a7.07 7.07 0 0 1 0-9.99A7.07 7.07 0 0 1 9 5.32V8.9a3.95 3.95 0 1 0 2.97 3.88V3h2.53Z" fill="currentColor"/></svg>
+            <span>TikTok</span>
+          </a>
+
+          <a href="https://www.linkedin.com/in/azka-arrafi-275b78336?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="LinkedIn">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.94 8.5A1.94 1.94 0 1 1 5 6.56a1.94 1.94 0 0 1 1.94 1.94Zm.06 3.15V20H4.3v-8.35h2.7Zm7.12 0c.03 0 .06.01.08.01h.1v1.48h-.1c-.65-.83-1.94-1.31-3.37-1.31-2.86 0-4.84 1.93-4.84 4.66V20H8v-8.35h2.65v1.27c.76-1.1 2.1-1.76 3.6-1.76 1.72 0 2.86.7 3.42 1.76.6 1.09.95 2.53.95 4.13V20h-2.69v-5.01c0-2.15-.89-3.35-2.74-3.35Z" fill="currentColor"/></svg>
+            <span>LinkedIn</span>
+          </a>
+
+          <a href="https://youtube.com/@azkaarrafi8651?si=nH0xITMr-8Z5HXNd" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="YouTube">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21.6 7.3a2.8 2.8 0 0 0-2-2C18 5 12 5 12 5s-6 0-7.6.3a2.8 2.8 0 0 0-2 2A29.1 29.1 0 0 0 0 12a29.1 29.1 0 0 0 .4 4.7 2.8 2.8 0 0 0 2 2C6 19 12 19 12 19s6 0 7.6-.3a2.8 2.8 0 0 0 2-2A29.1 29.1 0 0 0 24 12a29.1 29.1 0 0 0-.4-4.7ZM9.8 15.5V8.5l5.7 3.5-5.7 3.5Z" fill="currentColor"/></svg>
+            <span>YouTube</span>
+          </a>
+
+          <a href="https://www.facebook.com/share/1G43gC3yYD/" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="Facebook">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.6 21v-7.2h2.4l.4-2.9h-2.8V9.2c0-.8.2-1.4 1.4-1.4h1.5V5.1c-.3 0-1.1-.1-2.1-.1-2.1 0-3.5 1.3-3.5 3.7v2.1H8.3v2.9h2.3V21h3Z" fill="currentColor"/></svg>
+            <span>Facebook</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="map-panel">
+      <h2>Lokasi</h2>
+      <iframe title="Peta lokasi" src="https://www.google.com/maps?q=Jakarta%20Indonesia&z=12&output=embed" loading="lazy"></iframe>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© <span id="year"></span> Portofolio Pribadi.</p>
+  </footer>
+</body>
+</html>

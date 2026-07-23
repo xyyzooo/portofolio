@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Keahlian | Portofolio</title>
+  <meta name="description" content="Informasi hard skill dan soft skill." />
+  <link rel="stylesheet" href="styles.css" />
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <img src="assets/logo.svg" alt="Logo portofolio" class="brand-logo" />
+      <div>
+        <p class="brand-kicker">Portfolio</p>
+        <h1>Bidang Keahlian</h1>
+      </div>
+    </div>
+
+    <button class="menu-toggle" aria-label="Buka menu navigasi" aria-expanded="false">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+
+    <nav class="main-nav" aria-label="Navigasi utama">
+      <a href="index.html">Beranda</a>
+      <a href="profil.html">Profil</a>
+      <a href="skill.html" class="active">Keahlian</a>
+      <a href="project.html">Proyek</a>
+      <a href="kontak.html">Kontak</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div>
+        <p class="eyebrow">Keahlian</p>
+        <h2>Hard skill dan soft skill yang mendukung karya digital saya.</h2>
+        <p class="hero-copy">
+          Saya mampu membangun website dengan struktur rapi, desain antarmuka menarik, serta interaksi yang mudah digunakan. Di sisi lain, saya juga menilai pentingnya komunikasi, ketekunan, dan kolaborasi.
+        </p>
+      </div>
+    </section>
+
+    <section class="content-grid skill-grid">
+      <article class="info-card">
+        <p class="card-label">Hard Skill</p>
+        <ul class="skill-list">
+          <li>HTML5 & Semantic Markup</li>
+          <li>CSS3 & Responsive Layout</li>
+          <li>JavaScript & DOM Manipulation</li>
+          <li>UI/UX dasar untuk website dan game</li>
+          <li>Godot Engine</li>
+          <li>Pengelolaan tugas dengan tools Microsoft</li>
+        </ul>
+      </article>
+
+      <article class="info-card">
+        <p class="card-label">Soft Skill</p>
+        <ul class="skill-list">
+          <li>Komunikasi yang jelas</li>
+          <li>Disiplin dan konsisten belajar</li>
+          <li>Kolaborasi dan kerja tim</li>
+          <li>Problem solving yang sistematis</li>
+          <li>Ketelitian dalam detail dan kualitas</li>
+          <li>Adaptif terhadap feedback</li>
+        </ul>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© <span id="year"></span> Portofolio Pribadi.</p>
+  </footer>
+</body>
+</html>
